@@ -25,9 +25,9 @@ let dependencies: [PackageDescription.Package.Dependency] = isLocalDev ? localDe
 let package = Package(
     name: "OversizeNetwork",
     platforms: [
-        .macOS(.v12),
-        .iOS(.v15),
-        .tvOS(.v15),
+        .macOS("12.1"),
+        .iOS("15.2"),
+        .tvOS("15.2"),
         .watchOS(.v9),
     ],
     products: [
